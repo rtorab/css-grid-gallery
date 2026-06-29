@@ -30,7 +30,8 @@ css-grid-gallery/
 └── README.md
 
 ## Live Demo
-GitHub Pages link
+View the project online:
+https://rtorab.github.io/css-grid-gallery/
 
 ## Author
 Reyhaneh Torab

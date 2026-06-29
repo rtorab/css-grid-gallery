@@ -153,19 +153,6 @@ body{
 
 /* Responsive */
 @media (max-width: 480px) {
-    /* .item--large{
-        grid-column: span 1;
-        grid-row: span 1;
-    }
-
-    .item--wide{
-        grid-column: span 1;
-    }
-
-    .item--tall{
-        grid-row: span 1;
-    } */
-
     .item--large, .item--tall, .item--wide{
         grid-column: span 1;
         grid-row: span 1;
